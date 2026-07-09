@@ -1,0 +1,32 @@
+# ---- Core orchestration ----
+langgraph>=0.2.60
+langchain>=0.3.20
+langchain-core>=0.3.40
+langchain-community>=0.3.20
+
+# ---- Groq (hosted LLM — needs GROQ_API_KEY) ----
+langchain-groq>=0.2.0
+
+# ---- Local embeddings for RAG (Groq has no embeddings endpoint) ----
+langchain-huggingface>=0.1.2
+sentence-transformers>=3.0.0
+
+# ---- MCP (Model Context Protocol) ----
+mcp>=1.2.0
+langchain-mcp-adapters>=0.1.0
+
+# ---- RAG vector store ----
+faiss-cpu>=1.9.0
+
+# ---- Web search (free, no API key) ----
+ddgs>=6.0.0
+
+# ---- Utilities ----
+pydantic>=2.7.0
+python-dotenv>=1.0.1
+
+# ---- Optional demo UI ----
+streamlit>=1.40.0
+
+# ---- Optional: only if you switch LLM_PROVIDER back to a local model ----
+# langchain-ollama>=0.2.3
